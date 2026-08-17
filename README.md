@@ -278,7 +278,8 @@ Sistema de controle de acesso integrando **aplicação web, reconhecimento facia
 
 `React` `NestJS` `PostgreSQL` `Docker` `TCP/IP` `IoT`
 
-➡️ [Ver projeto](LINK_DO_REPOSITORIO)
+➡️ [Ver projeto](https://github.com/thiago-boaventura/facilAcesso-CaseStudy)
+➡️ [URL](https://www.facilacesso.com.br)
 
 ---
 
@@ -295,7 +296,8 @@ Plataforma SaaS para **triagem e automação de atendimento via WhatsApp utiliza
 
 `React` `NestJS` `PostgreSQL` `Docker` `AI` `WhatsApp`
 
-➡️ [Ver projeto](LINK_DO_REPOSITORIO)
+➡️ [Ver projeto](https://github.com/thiago-boaventura/filtraE-CaseStudy)
+➡️ [URL](https://www.filtrae.com.br)
 
 ---
 
@@ -305,7 +307,8 @@ Plataforma SaaS para **gestão de estoque, produtos, vendas e PDV**, destinada a
 
 `React` `NestJS` `PostgreSQL` `Docker` `SaaS`
 
-➡️ [Ver projeto](LINK_DO_REPOSITORIO)
+➡️ [Ver projeto](https://github.com/thiago-boaventura/alfaEstoque-CaseStudy)
+➡️ [URL](https://www.alfaestoque.com.br)
 
 ---
 
@@ -315,4 +318,3 @@ Plataforma para gerenciamento de uma rede de **carregadores de veículos elétri
 
 `OCPP` `WebSockets` `IoT` `PostgreSQL` `Docker`
 
-➡️ [Ver projeto](LINK_DO_REPOSITORIO)
