@@ -7,7 +7,7 @@ Desenvolvo **sistemas SaaS, ERPs e aplicações web**, atuando desde a concepç�
 Minha atuação combina **Engenharia de Software moderna**, **Inteligência Artificial** e **mais de 20 anos de experiência em gestão de infraestrutura de TI** (servidores, redes, firewalls, virtualização e segurança corporativa).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-boaventura-7061421a1/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xthiago@live.com)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thiagoboaventurap@yahoo.com.br)
 
 ---
 
